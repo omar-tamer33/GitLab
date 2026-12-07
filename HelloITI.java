@@ -6,4 +6,7 @@ public class HelloITI {
     public void printHelloGit() {
         System.out.println("Hello Git");
     }
+	public void helloOmar() {
+		System.out.println("Hello Omar");
+	}
 }
