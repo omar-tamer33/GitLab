@@ -9,4 +9,7 @@ public class HelloITI {
 	public void helloOmar() {
 		System.out.println("Hello Omar");
 	}
+	public void helloTamer() {
+		System.out.println("Hello Tamer");
+	}
 }
