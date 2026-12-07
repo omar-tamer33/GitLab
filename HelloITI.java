@@ -12,4 +12,10 @@ public class HelloITI {
     public void helloAbdelrahman() {
         System.out.println("Hello Abdelrahman");
     }
+  public void helloYusef() {
+        System.out.println("Hello Yusef");
+    }
+	public void helloTamer() {
+		System.out.println("Hello Tamer");
+	}
 }
